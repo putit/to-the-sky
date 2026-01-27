@@ -9,12 +9,14 @@ A simple Node.js REST API for querying D&D spells.
 
 ## Environment Variables
 
-| Variable            | Description                  | Default |
-| ------------------- | ---------------------------- | ------- |
-| `DATABASE_URL`      | PostgreSQL connection string | -       |
-| `DATABASE_USERNAME` | Database username            | -       |
-| `DATABASE_PASSWORD` | Database password            | -       |
-| `PORT`              | Server port                  | 8080    |
+| Variable            | Description                            |
+| ------------------- | -------------------------------------- |
+| `DATABASE_HOST`     | Database host                          |
+| `DATABASE_PORT`     | Database port                          |
+| `DATABASE_NAME`     | Database name                          |
+| `DATABASE_USERNAME` | Database username                      |
+| `DATABASE_PASSWORD` | Database password                      |
+| `PORT`              | Server port (only needed for the app)  |
 
 ## Setup
 

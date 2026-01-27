@@ -1,9 +1,8 @@
-require('dotenv').config();
 const express = require('express');
 const pool = require('./db');
 
 const app = express();
-const PORT = process.env.PORT || 8080;
+const PORT = process.env.PORT;
 
 app.get('/health', async (req, res) => {
   try {
