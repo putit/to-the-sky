@@ -9,6 +9,8 @@ A simple Node.js REST API for querying D&D spells.
 
 ## Environment Variables
 
+The app can also use a `.env` file at its root directory.
+
 | Variable            | Description                            |
 | ------------------- | -------------------------------------- |
 | `DATABASE_HOST`     | Database host                          |
